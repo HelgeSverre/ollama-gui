@@ -67,7 +67,7 @@ src/
 
 - `ci.yml`: lint, format check, unit tests and build on every push and PR.
 - `catalog.yml`: on demand only (no schedule; releases run `bun run catalog:update` locally), re-scrapes the Ollama library and opens or updates a `chore/model-catalog` PR when the data changed. Under act it prints the diff and PR text instead of pushing.
-- `docker.yml`: publishes the image to GHCR from `main` and `v*` tags.
+- `docker.yml`: publishes the image to GHCR on `v*` tags only (plus manual `workflow_dispatch`).
 - `bun run ci:local` pulls the runner image with the Docker CLI and runs act with `--pull=false`; act's own registry login fails with some Docker keychain setups.
 
 ### Conventions
