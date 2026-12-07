@@ -5,6 +5,8 @@ updates:
     schedule:
       interval: weekly
       day: monday
+      time: "04:00"
+      timezone: Europe/Oslo
     labels: [dependencies]
     open-pull-requests-limit: 5
     groups:
@@ -20,6 +22,8 @@ updates:
     schedule:
       interval: weekly
       day: monday
+      time: "04:00"
+      timezone: Europe/Oslo
     labels: [dependencies]
     groups:
       actions:
@@ -30,4 +34,6 @@ updates:
     schedule:
       interval: weekly
       day: monday
+      time: "04:00"
+      timezone: Europe/Oslo
     labels: [dependencies]
