@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.8] - 2026-12-07
+
+### Changed
+
+- **Dependencies**: Updated `@stylistic/eslint-plugin` from 5.10.0 to 6.0.1 (#99) and 19 other runtime and development dependencies to their latest minor and patch releases (supersedes #100).
+- **Model catalog**: Refreshed the Ollama library snapshot from 272 to 278 models.
+- **Model catalog**: Updated pull counts, sizes, and capabilities of existing models.
+
+### Added
+
+- **Model catalog**: Added `qwen4`, `medgemma2`, `flint-1.1`, `glm-5.4`, `molmo3`, and `ergo`.
+
 ## [2.0.7] - 2026-11-23
 
 ### Changed
