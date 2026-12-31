@@ -5,6 +5,18 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.9] - 2026-12-31
+
+### Changed
+
+- **Dependencies**: Updated 17 runtime and development dependencies (#104), then `@tabler/icons-vue` to 3.65.0, `katex` to 0.19.6, `markdown-it` to 15.3.0, `typescript-eslint` to 8.79.0, `vue-tsc` to 3.4.5, `@stylistic/eslint-plugin` to 6.1.2, and transitive dependencies. TypeScript stays on 6.0.3 because `typescript-eslint` does not support 7 yet.
+- **Model catalog**: Refreshed the Ollama library snapshot from 278 to 286 models.
+- **Model catalog**: Updated pull counts, sizes, and capabilities of existing models.
+
+### Added
+
+- **Model catalog**: Added `muse-glimmer-1.5`, `mistral-5-nano`, `nemotron-3.5-decision`, `molmoweb2`, `clef-2`, `mistral-5-flash`, `embeddinggemma-biomed`, and `d3.1-nano`.
+
 ## [2.0.8] - 2026-12-07
 
 ### Changed
